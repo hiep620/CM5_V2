@@ -40,7 +40,6 @@ High-speed differential pairs and single-ended traces are routed with controlled
 
 ---
 ## 🖼️ 3D PCB Preview
-## 🖼️ 3D PCB Preview
 
 | Top View | Bottom View |
 | :---: | :---: |
