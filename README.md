@@ -40,14 +40,12 @@ High-speed differential pairs and single-ended traces are routed with controlled
 
 ---
 ## 🖼️ 3D PCB Preview
+## 🖼️ 3D PCB Preview
 
 | Top View | Bottom View |
 | :---: | :---: |
-| ![CM5_V2 3D Top](images/Top) | ![CM5_V2 3D Bottom](images/Bottom) |
+| <img width="380" alt="Top" src="https://github.com/user-attachments/assets/bdc4e436-d7a5-4c86-916d-81b81b78ef0c" /> | <img width="380" alt="Bottom" src="https://github.com/user-attachments/assets/6c374322-d6ed-41f5-a1a6-34f627ccf5e0" /> |
 
-## 🔀 System Block Diagram
-
-![CM5_V2 Block Diagram](images/block_diagram.png)
 ## 📂 Repository Structure
 
 ```text
