@@ -39,7 +39,15 @@ High-speed differential pairs and single-ended traces are routed with controlled
 * **Reference Document:** `Thông số trở kháng/Thông số trở kháng .docx`
 
 ---
+## 🖼️ 3D PCB Preview
 
+| Top View | Bottom View |
+| :---: | :---: |
+| ![CM5_V2 3D Top](images/Top) | ![CM5_V2 3D Bottom](images/Bottom) |
+
+## 🔀 System Block Diagram
+
+![CM5_V2 Block Diagram](images/block_diagram.png)
 ## 📂 Repository Structure
 
 ```text
