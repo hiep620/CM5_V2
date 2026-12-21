@@ -1,0 +1,8 @@
+Record=TopLevelDocument|FileName=Ethernet.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=GPIO.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=HDMI.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=Micro SD.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=MIPI.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=PCIe.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=Power.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=Ethernet.SchDoc|FileName=USB.SchDoc|SheetNumber=4
